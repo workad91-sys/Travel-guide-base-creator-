@@ -1,0 +1,7 @@
+{
+  "name": "VoyageIntel: Tourism Intelligence Engine",
+  "description": "AI-powered tourism intelligence engine providing deep insights into accommodations, local operators, experiences, and comprehensive city/destination guides using real-time web and maps data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
